@@ -1,6 +1,4 @@
-<!-- ===================== HEADER ===================== -->
-
-<div align="center">
+ <div align="center">
 
 <img src="./assets/header.svg" width="100%" alt="Krishnakant Sharma Header"/>
 
@@ -9,8 +7,6 @@
 </div>
 
 <br/>
-
-<!-- ===================== ABOUT ME ===================== -->
 
 ## `> whoami`
 
@@ -64,15 +60,13 @@ Building practical software solutions and exploring how technology can solve rea
 
 <br/>
 
-<!-- ===================== TECH STACK ===================== -->
-
 ## `> technology_stack`
 
 <div align="center">
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript" />
+<img src="https://skillicons.dev/icons?i=c,java,python,javascript,typescript" />
 
 ### Frontend
 
@@ -80,7 +74,11 @@ Building practical software solutions and exploring how technology can solve rea
 
 ### Backend & Databases
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb" />
+
+### AI / ML
+
+<img src="https://skillicons.dev/icons?i=pytorch,opencv" />
 
 ### Tools & Platforms
 
@@ -89,8 +87,6 @@ Building practical software solutions and exploring how technology can solve rea
 </div>
 
 <br/>
-
-<!-- ===================== PROJECTS ===================== -->
 
 ## `> featured_projects`
 
@@ -129,40 +125,38 @@ An inventory intelligence platform designed to help businesses manage products, 
 
 <td width="50%" valign="top">
 
-<h3 align="center">NextTask</h3>
+<h3 align="center">GestureBot</h3>
 
 <div align="center">
 
-<a href="https://github.com/KrishnaKant333/NextTask">
-<img src="https://img.shields.io/badge/PROJECT-FULL%20STACK%20TASK%20APP-BD93F9?style=for-the-badge&logo=github&logoColor=black" />
+<a href="https://github.com/KrishnaKant333/GestureBot">
+<img src="https://img.shields.io/badge/PROJECT-COMPUTER%20VISION-50FA7B?style=for-the-badge&logo=github&logoColor=black" />
 </a>
 
 </div>
 
 <br/>
 
-A full-stack task management application built to practice frontend development, REST APIs, database operations, and CRUD functionality.
+A vision-controlled robot simulation system that uses a custom-trained CNN to recognize hand gestures and translate them into commands for a virtual mobile robot.
 
 **Key Features**
 
-- Create tasks
-- Update tasks
-- Delete tasks
-- Mark tasks as completed
-- REST API integration
-- MongoDB database
+- Custom six-class gesture recognition CNN
+- Real-time camera preview
+- WebSocket-based gesture predictions
+- Interactive 2D robot simulation
+- Keyboard and manual controls
+- Obstacle collision detection and emergency stop
 
 **Technologies**
 
-`React` `Node.js` `Express` `MongoDB` `Axios`
+`Python` `PyTorch` `OpenCV` `FastAPI` `Next.js` `TypeScript`
 
 </td>
 </tr>
 </table>
 
 <br/>
-
-<!-- ===================== CURRENT FOCUS ===================== -->
 
 ## `> current_focus`
 
@@ -198,7 +192,7 @@ Exploring deployment workflows, cloud platforms, and infrastructure fundamentals
 
 ### `04` Artificial Intelligence
 
-Exploring machine learning and AI-powered software systems.
+Exploring machine learning, deep learning, and computer vision through practical projects.
 
 </td>
 </tr>
@@ -214,18 +208,15 @@ Understanding scalable and maintainable software architecture.
 
 <td width="50%" valign="top">
 
-### `06` Continuous Learning
+### `06` Open Source
 
-Improving technical skills through projects, experimentation, and problem solving.
+Learning collaborative development and contributing to real-world projects.
 
 </td>
 </tr>
 </table>
 
 <br/>
-
-
-<!-- ===================== GITHUB ACTIVITY ===================== -->
 
 ## `> github_activity`
 
@@ -240,13 +231,12 @@ Improving technical skills through projects, experimentation, and problem solvin
 <a href="https://github.com/KrishnaKant333">
 
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=KrishnaKant333&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF&langs_count=8" height="180" />
+
 </a>
 
 </div>
 
 <br/>
-
-<!-- ===================== CONTRIBUTION STREAK ===================== -->
 
 ## `> contribution_streak`
 
@@ -258,8 +248,6 @@ Improving technical skills through projects, experimentation, and problem solvin
 
 <br/>
 
-<!-- ===================== CONTRIBUTION SNAKE ===================== -->
-
 ## `> contribution_map`
 
 <div align="center">
@@ -269,9 +257,6 @@ Improving technical skills through projects, experimentation, and problem solvin
 </div>
 
 <br/>
-
-
-<!-- ===================== CONNECT ===================== -->
 
 ## `> connect_with_me`
 
@@ -293,10 +278,8 @@ Improving technical skills through projects, experimentation, and problem solvin
 
 <br/>
 
-<!-- ===================== FOOTER ===================== -->
-
 <div align="center">
-    
+
 <img src="./assets/footer.svg" width="100%" alt="Footer Banner"/>
 
 </div>
