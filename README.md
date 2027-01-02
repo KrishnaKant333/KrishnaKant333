@@ -2,7 +2,23 @@
 
 <img src="./assets/header.svg" width="100%" alt="Krishnakant Sharma Header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=19&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=850&lines=Building+systems+that+solve+real-world+problems;Full+Stack+Developer+in+progress;Exploring+AI%2C+Cloud+%26+DevOps;Turning+ideas+into+functional+products" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=19&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=850&lines=Learning+by+Building;Full+Stack+Development+%26+Software+Engineering;Exploring+ML%2C+Deep+Learning+%26+Agentic+AI;Building+and+Contributing+to+Open+Source" />
+
+</div>
+
+<br/>
+
+## `> open_source`
+
+<div align="center">
+
+<img src="./assets/swoc-badge-KrishnaKant333.webp"
+     width="340"
+     alt="SWoC Season 7 Contributor Badge" />
+
+<h3>Social Winter of Code — Season 7</h3>
+
+Open Source Contributor · 2027
 
 </div>
 
@@ -18,23 +34,30 @@
 const krishnakant = {
     name: "Krishnakant Sharma",
     username: "KrishnaKant333",
-    role: "Computer Science Student & Developer",
+    role: "Computer Engineering Student & Developer",
+    experience: "Software Development Intern @ Vyonex",
 
     focus: [
         "Full Stack Development",
+        "Machine Learning & Deep Learning",
         "Software Engineering",
-        "Artificial Intelligence",
-        "DevOps"
+        "Open Source"
     ],
 
     currentlyLearning: [
-        "Advanced Backend Development",
-        "Cloud Technologies",
-        "Machine Learning",
+        "Deep Learning Architectures",
+        "LLMs & Agentic AI",
+        "Java Backend Development",
         "System Design"
     ],
 
-    mindset: "Learn. Build. Improve. Repeat."
+    openSource: {
+        program: "SWoC 2027",
+        season: 7,
+        role: "Contributor"
+    },
+
+    mindset: "Learning by Building."
 };
 ```
 
@@ -44,15 +67,17 @@ const krishnakant = {
 
 ### `> mission`
 
-Building practical software solutions and exploring how technology can solve real-world problems.
+Building practical, intelligent and maintainable
+software systems while continuously improving
+my engineering fundamentals.
 
 <br/>
 
 - Building full-stack applications
-- Learning backend architecture
-- Exploring AI-powered systems
-- Improving problem-solving skills
-- Experimenting with emerging technologies
+- Developing ML-powered systems
+- Exploring LLMs and AI agents
+- Strengthening backend engineering
+- Contributing to open-source projects
 
 </td>
 </tr>
@@ -78,11 +103,11 @@ Building practical software solutions and exploring how technology can solve rea
 
 ### AI / ML
 
-<img src="https://skillicons.dev/icons?i=pytorch,opencv" />
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn" />
 
 ### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,postman,vercel" />
 
 </div>
 
@@ -137,20 +162,23 @@ An inventory intelligence platform designed to help businesses manage products, 
 
 <br/>
 
-A vision-controlled robot simulation system that uses a custom-trained CNN to recognize hand gestures and translate them into commands for a virtual mobile robot.
+A real-time gesture-controlled robot simulation system
+that combines computer vision and deep learning to
+translate hand gestures into virtual robot commands.
 
 **Key Features**
 
-- Custom six-class gesture recognition CNN
-- Real-time camera preview
+- Custom six-class CNN trained on 6,600 images
+- MediaPipe hand landmark integration
+- Real-time gesture recognition
 - WebSocket-based gesture predictions
 - Interactive 2D robot simulation
-- Keyboard and manual controls
-- Obstacle collision detection and emergency stop
+- Collision detection and emergency stop
 
 **Technologies**
 
-`Python` `PyTorch` `OpenCV` `FastAPI` `Next.js` `TypeScript`
+`Python` `PyTorch` `OpenCV` `MediaPipe` `FastAPI`
+`Next.js` `TypeScript`
 
 </td>
 </tr>
@@ -164,35 +192,19 @@ A vision-controlled robot simulation system that uses a custom-trained CNN to re
 <tr>
 <td width="50%" valign="top">
 
-### `01` Full Stack Development
+### `01` Full Stack Engineering
 
-Building real-world applications using modern frontend and backend technologies.
-
-</td>
-
-<td width="50%" valign="top">
-
-### `02` Backend Engineering
-
-Learning REST APIs, database architecture, and server-side development.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### `03` DevOps
-
-Exploring deployment workflows, cloud platforms, and infrastructure fundamentals.
+Building practical applications with modern frontend,
+backend and database technologies.
 
 </td>
 
 <td width="50%" valign="top">
 
-### `04` Artificial Intelligence
+### `02` Machine Learning & Deep Learning
 
-Exploring machine learning, deep learning, and computer vision through practical projects.
+Studying ML algorithms, neural networks and computer
+vision through hands-on implementations.
 
 </td>
 </tr>
@@ -200,9 +212,30 @@ Exploring machine learning, deep learning, and computer vision through practical
 <tr>
 <td width="50%" valign="top">
 
-### `05` System Design
+### `03` LLMs & Agentic AI
 
-Understanding scalable and maintainable software architecture.
+Exploring language models, tool calling, agentic
+frameworks and intelligent software systems.
+
+</td>
+
+<td width="50%" valign="top">
+
+### `04` Backend Engineering
+
+Strengthening Java backend development, API design,
+database architecture and server-side fundamentals.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### `05` System Design & DevOps
+
+Understanding scalable architectures, containerization
+and software deployment workflows.
 
 </td>
 
@@ -210,7 +243,8 @@ Understanding scalable and maintainable software architecture.
 
 ### `06` Open Source
 
-Learning collaborative development and contributing to real-world projects.
+Contributing to real-world repositories, collaborating
+with maintainers and preparing for GSoC 2027.
 
 </td>
 </tr>
